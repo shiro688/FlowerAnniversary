@@ -1,0 +1,178 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,500;1,900&display=swap');
+
+* {
+    font-family: 'Poppins', cursive;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    color: #fff;
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: #2B1B3B; /* Deep Love Purple background */
+    overflow: hidden;
+}
+
+.greetings {
+    font-size: 6rem;
+    font-weight: 900;
+    color: #F8A3D1; /* Soft Pink for text */
+}
+
+.greetings > span {
+    animation: glow 2.5s ease-in-out infinite;
+    display: inline-block;
+}
+
+/* Sequential animation delays */
+.greetings > span:nth-child(1) { animation-delay: 0s; }
+.greetings > span:nth-child(2) { animation-delay: 0.2s; }
+.greetings > span:nth-child(3) { animation-delay: 0.4s; }
+.greetings > span:nth-child(4) { animation-delay: 0.6s; }
+.greetings > span:nth-child(5) { animation-delay: 0.8s; }
+.greetings > span:nth-child(6) { animation-delay: 1s; }
+.greetings > span:nth-child(7) { animation-delay: 1.2s; }
+.greetings > span:nth-child(8) { animation-delay: 1.4s; }
+
+@keyframes glow {
+    0%, 100% {
+        color: #F8A3D1; /* Soft pink glow */
+        text-shadow: 0 0 12px #F8A3D1, 0 0 50px #F8A3D1, 0 0 100px #F8A3D1;
+    }
+    50% {
+        color: #E0006D; /* Vibrant Love Pink */
+        text-shadow: 0 0 12px #E0006D, 0 0 50px #E0006D, 0 0 100px #E0006D;
+    }
+}
+
+.description {
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+    color: #F8A3D1; /* Soft Pink */
+}
+
+.button a {
+    text-decoration: none;
+    font-size: 1rem;
+    color: #F8A3D1; /* Soft Pink */
+}
+
+/* Button styles */
+.button button {
+    background-color: #E0006D; /* Vibrant Love Pink background */
+    border: none;
+    padding: 10px 20px;
+    font-size: 18px;
+    cursor: pointer;
+    position: relative;
+    border-radius: 20px;
+    transition: background-color 0.3s ease-in-out;
+}
+
+.button button a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.button button:hover {
+    background-color: #F8A3D1; /* Soft Pink on hover */
+    box-shadow: 0 0 10px #F8A3D1, 0 0 20px #F8A3D1, 0 0 30px #F8A3D1; /* Soft Pink glow */
+}
+
+/* Responsive */
+@media screen and (max-width: 574px) {
+    .greetings {
+        display: block;
+        font-size: 3rem;
+        font-weight: 500;
+        text-align: center;
+    }
+    .description {
+        font-size: 1rem;
+    }
+    .button a {
+        font-size: 0.5rem;
+    }
+}
+
+.letter {
+    max-width: 600px;
+    margin: 30px 20px;
+    padding: 25px 35px;
+    background: linear-gradient(135deg, rgba(248, 163, 209, 0.15), rgba(224, 0, 109, 0.1));
+    border: 2px solid #F8A3D1;
+    border-radius: 20px;
+    font-size: 1.2rem;
+    line-height: 1.9;
+    color: #FFD1E8;
+    text-align: center;
+    box-shadow: 0 0 15px rgba(248, 163, 209, 0.4), 0 0 30px rgba(224, 0, 109, 0.2);
+    backdrop-filter: blur(8px);
+    animation: fadeInLetter 2s ease-in-out;
+    position: relative;
+}
+
+/* Optional heart decoration at top center */
+.letter::before {
+    content: "❤️";
+    font-size: 2rem;
+    position: absolute;
+    top: -20px;
+    left: 50%;
+    transform: translateX(-50%);
+    animation: pulseHeart 1.5s infinite;
+}
+
+@keyframes fadeInLetter {
+    0% {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes pulseHeart {
+    0%, 100% {
+        transform: translateX(-50%) scale(1);
+    }
+    50% {
+        transform: translateX(-50%) scale(1.2);
+    }
+}
+
+.letter p {
+    margin: 0;
+}
+
+.anniversary-title {
+    font-family: 'Poppins', sans-serif;
+    font-size: 3rem;
+    color: #F8A3D1; /* Soft pink */
+    text-align: center;
+    margin-top: 30px;
+    margin-bottom: 20px;
+    animation: fadeInTitle 2s ease-in-out;
+    text-shadow: 0 0 10px #F8A3D1, 0 0 20px #E0006D;
+}
+
+/* Optional: fade-in animation */
+@keyframes fadeInTitle {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
